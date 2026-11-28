@@ -144,7 +144,6 @@ dns.enzonix.com
 dns.feldy.my.id
 dns.frank-ruan.com
 dns.glf.wtf
-dns.glorydns.com
 dns.hafidzradhival.my.id
 dns.hakutakucn.com
 dns.henek.ovh
@@ -369,11 +368,13 @@ lim01.dnscry.pt
 local.sufly.top
 lon-dns.bitdefender.net
 lukscasino-479-tr.xyz
+lukscasino-929-tr.xyz
 luna-is.so-gorgeo.us.kg
 lux1.nixnet.xyz
 lv1.nixnet.xyz
 mailkyb.co
 mainframe.dewed.de
+mendozasdelivery.com
 minilla.store
 mnrv.trade
 mru01.dnscry.pt
