@@ -21,10 +21,8 @@ adguard-dns.rouga.ch
 adguard-dns.turker.info
 adguard-ironhide.ultima-thule.ru
 adguard-server.cf
-adguard.ajinga.net
 adguard.ambiya.net
 adguard.avdkishore.dev
-adguard.beliefanx.cn
 adguard.cloudmini.net
 adguard.dekonix.ru
 adguard.dessoi.cloud
@@ -84,7 +82,6 @@ cloud.198.games
 console.carestyle.org
 cossxiu.ga
 cvt-ic-us-adns-001.clearviewtechnology.net
-cynntex.fun
 de.adhole.org
 de.teradns.org
 deep-henchman-excuse.cfd
