@@ -34,6 +34,7 @@ adguard.k0rap.com
 adguard.konikoni428.com
 adguard.kss.ovh
 adguard.lista.my.id
+adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
 adguard.mrmartian.co
@@ -85,6 +86,7 @@ cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
 de.adhole.org
 de.teradns.org
+deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -131,14 +133,12 @@ dns.dnssilo.top
 dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
-dns.dyn1.de
 dns.east.comss.one
 dns.edgy.network
 dns.editechstudio.com
 dns.ellichua.com
 dns.emeraldonion.org
 dns.emiliyan.com
-dns.enzonix.com
 dns.feldy.my.id
 dns.frank-ruan.com
 dns.glf.wtf
