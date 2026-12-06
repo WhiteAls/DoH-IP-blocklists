@@ -124,6 +124,7 @@ dns.comeonjames.club
 dns.cooluc.com
 dns.criena.net
 dns.cybershell.xyz
+dns.d365.in
 dns.d96.info
 dns.dns-over-https.com
 dns.dnsoverhttps.net
@@ -132,6 +133,7 @@ dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
 dns.east.comss.one
+dns.edgeburnmedia.com
 dns.edgy.network
 dns.editechstudio.com
 dns.ellichua.com
