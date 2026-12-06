@@ -85,6 +85,7 @@ cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
 de.adhole.org
 de.teradns.org
+deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -133,7 +134,6 @@ dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
 dns.east.comss.one
-dns.edgeburnmedia.com
 dns.edgy.network
 dns.editechstudio.com
 dns.ellichua.com
@@ -192,6 +192,7 @@ dns.pragmasec.nl
 dns.princex.net
 dns.privado.ovh
 dns.privilab.net
+dns.propheci.xyz
 dns.rafn.is
 dns.reckoningslug.name
 dns.repinger.my.id
@@ -373,6 +374,7 @@ lv1.nixnet.xyz
 mailkyb.co
 mainframe.dewed.de
 mendozasdelivery.com
+mikezhang.xyz
 minilla.store
 mnrv.trade
 mru01.dnscry.pt
