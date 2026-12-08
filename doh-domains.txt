@@ -307,6 +307,7 @@ dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
+dns.dyn1.de
 dns.eddi.net
 dns.edgeburnmedia.com
 dns.edison42.dev
@@ -408,7 +409,6 @@ dns.kugoapps.com
 dns.kukal.cz
 dns.kusoneko.moe
 dns.kuuhaku.moe
-dns.kxy.ink
 dns.l337.site
 dns.labnekotest.site
 dns.lars-lehmann.net

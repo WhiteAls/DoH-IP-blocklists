@@ -132,7 +132,6 @@ dns.dnssilo.top
 dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
-dns.dyn1.de
 dns.east.comss.one
 dns.edgy.network
 dns.editechstudio.com
@@ -163,6 +162,7 @@ dns.janl.eu
 dns.joaofidelix.com.br
 dns.jupitrdns.com
 dns.keke125.com
+dns.kxy.ink
 dns.lashes-brow.ru
 dns.learningman.top
 dns.lightmaster.pw
