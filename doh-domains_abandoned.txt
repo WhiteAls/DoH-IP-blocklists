@@ -34,6 +34,7 @@ adguard.k0rap.com
 adguard.konikoni428.com
 adguard.kss.ovh
 adguard.lista.my.id
+adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
 adguard.mrmartian.co
@@ -212,6 +213,7 @@ dns.theres.one
 dns.tierradeayala.com
 dns.truong.fi
 dns.vinokurov.tk
+dns.vip-kingstore.xyz
 dns.vishalk.com
 dns.vojtat.cz
 dns.wahr.top
@@ -328,6 +330,9 @@ fr-gra-w-f-1.nashkan.net
 fr-gra-w-p-1.nashkan.net
 fra1.eyecay.xyz
 gateway.fomichev.cloud
+gb-lon-w-f-1.nashkan.net
+gb-lon-w-p-1.nashkan.net
+gb-lon-w-p-2.nashkan.net
 gclouddns.com
 geshido.vpn.geshido.ru
 groupy.ga
@@ -349,6 +354,7 @@ iris.woozeno.eu
 irre.li
 jambi.undo.it
 jit.ddns.net
+jp-tyo-w-p-1.nashkan.net
 jp.68360612.xyz
 jp.gridns.xyz
 jp.ray0512.win
@@ -389,6 +395,8 @@ nebula.tru.io
 nenam.eu
 nightlymoon.us.kg
 nl-ams2.doh.sb
+nl-dro-w-f-1.nashkan.net
+nl-dro-w-p-1.nashkan.net
 nl.rslvr.eu
 ns.lov.host
 ns1-doh.iriseden.fr

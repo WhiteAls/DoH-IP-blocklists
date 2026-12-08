@@ -821,9 +821,6 @@ fwgw.orangepipc.mywire.org
 galileo.math.unipd.it
 gb-cov-w-f-1.nashkan.net
 gb-cov-w-p-1.nashkan.net
-gb-lon-w-f-1.nashkan.net
-gb-lon-w-p-1.nashkan.net
-gb-lon-w-p-2.nashkan.net
 geg01.dnscry.pt
 getdnsapi.net
 google-public-dns-a.google.com
@@ -872,7 +869,6 @@ jnb01.dnscry.pt
 jp-dns1.bancuh.com
 jp-kix.doh.sb
 jp-nrt.doh.sb
-jp-tyo-w-p-1.nashkan.net
 jp01.dns4me.net
 jp2.ooroot.com
 jpdns.cola16.app
@@ -925,8 +921,6 @@ ndns.233py.com
 netcup.mismat.ch
 nicsezcheckfbi.gov
 nl-ams.doh.sb
-nl-dro-w-f-1.nashkan.net
-nl-dro-w-p-1.nashkan.net
 nl.dns.privex.io
 noads.imbuffering.com
 ns.00dani.me
