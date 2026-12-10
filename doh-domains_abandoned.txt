@@ -21,7 +21,6 @@ adguard-dns.rouga.ch
 adguard-dns.turker.info
 adguard-ironhide.ultima-thule.ru
 adguard-server.cf
-adguard.ajinga.net
 adguard.ambiya.net
 adguard.avdkishore.dev
 adguard.cloudmini.net
@@ -87,7 +86,6 @@ cvt-ic-us-adns-001.clearviewtechnology.net
 cynntex.fun
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -135,6 +133,7 @@ dns.dnssilo.top
 dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
+dns.dyn1.de
 dns.east.comss.one
 dns.edgy.network
 dns.editechstudio.com
@@ -279,7 +278,6 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
-doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org
@@ -330,6 +328,8 @@ fr-gra-w-f-1.nashkan.net
 fr-gra-w-p-1.nashkan.net
 fra1.eyecay.xyz
 gateway.fomichev.cloud
+gb-cov-w-f-1.nashkan.net
+gb-cov-w-p-1.nashkan.net
 gb-lon-w-f-1.nashkan.net
 gb-lon-w-p-1.nashkan.net
 gb-lon-w-p-2.nashkan.net
@@ -435,6 +435,7 @@ secondary.dns.seia.io
 secure-dns.dns-ga.de
 secure.avastdns.com
 secure.onedns.cc
+sg-w-p-1.nashkan.net
 sg.adhole.org
 sg.gridns.xyz
 sg.rslvr.eu
@@ -465,8 +466,16 @@ uncensored.ny1.dns.nixnet.xyz
 uradoori.org
 us-central.adhole.org
 us-chi-doh.sb
+us-chi-w-f-1.nashkan.net
+us-chi-w-p-1.nashkan.net
 us-east.adhole.org
+us-jac-w-f-1.nashkan.net
+us-jac-w-p-1.nashkan.net
+us-kan-w-f-1.nashkan.net
+us-kan-w-p-1.nashkan.net
 us-ny-alula.heliumcloud.cc
+us-nyc-w-f-1.nashkan.net
+us-nyc-w-p-1.nashkan.net
 us.rslvr.eu
 vanced.sytes.net
 vm.mytm.cc

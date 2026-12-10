@@ -36,6 +36,7 @@ adguard-dns.com
 adguard-kartoffel.zernico.de
 adguard.aa4.co.uk
 adguard.abd.ong
+adguard.ajinga.net
 adguard.alu.dog
 adguard.beliefanx.cn
 adguard.bitteeinbyte.de
@@ -157,7 +158,6 @@ cph01.dnscry.pt
 crypto.sx
 cube.neubsi.at
 cvt01.dnscry.pt
-cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -172,6 +172,7 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
+deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -305,7 +306,6 @@ dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
-dns.dyn1.de
 dns.eddi.net
 dns.edgeburnmedia.com
 dns.edison42.dev
@@ -818,8 +818,6 @@ frog.dns.qwer.pw
 fuchur.pentament.de
 fwgw.orangepipc.mywire.org
 galileo.math.unipd.it
-gb-cov-w-f-1.nashkan.net
-gb-cov-w-p-1.nashkan.net
 geg01.dnscry.pt
 getdnsapi.net
 google-public-dns-a.google.com
@@ -1059,7 +1057,6 @@ security.rabbitdns.org
 sg-dns1.bancuh.com
 sg-sin.doh.sb
 sg-w-f-1.nashkan.net
-sg-w-p-1.nashkan.net
 sg.yepdns.com
 sg01.dns4me.net
 sg1.dnswarden.com
@@ -1119,16 +1116,8 @@ unfiltered.adguard-dns.com
 unicast.censurfridns.dk
 unicast.uncensoreddns.org
 urology.wiki
-us-chi-w-f-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-f-1.nashkan.net
-us-kan-w-p-1.nashkan.net
-us-nyc-w-f-1.nashkan.net
-us-nyc-w-p-1.nashkan.net
 us-saj-w-f-1.nashkan.net
 us-saj-w-p-1.nashkan.net
 us.doh.cloudveil.org
