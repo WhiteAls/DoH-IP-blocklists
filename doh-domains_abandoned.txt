@@ -83,7 +83,7 @@ console.carestyle.org
 cossxiu.ga
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
-cynntex.fun
+de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
 dfw01.dnscry.pt
@@ -133,9 +133,7 @@ dns.dnssilo.top
 dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
-dns.dyn1.de
 dns.east.comss.one
-dns.edgy.network
 dns.editechstudio.com
 dns.ellichua.com
 dns.emeraldonion.org
