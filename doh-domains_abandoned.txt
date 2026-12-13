@@ -87,7 +87,6 @@ cvt-ic-us-adns-001.clearviewtechnology.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -136,6 +135,7 @@ dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
 dns.east.comss.one
+dns.edgy.network
 dns.editechstudio.com
 dns.ellichua.com
 dns.emeraldonion.org
@@ -430,6 +430,8 @@ privacydns.go6lab.si
 rdu01.dnscry.pt
 resolver-eu.lelux.fi
 resolver.noaddns.com
+ro-buc-w-f-1.nashkan.net
+ro-buc-w-p-1.nashkan.net
 sby-doh.limotelu.org
 secondary.dns.seia.io
 secure-dns.dns-ga.de
