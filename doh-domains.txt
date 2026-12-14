@@ -36,6 +36,7 @@ adguard-dns.com
 adguard-kartoffel.zernico.de
 adguard.aa4.co.uk
 adguard.abd.ong
+adguard.ajinga.net
 adguard.alu.dog
 adguard.beliefanx.cn
 adguard.bitteeinbyte.de
@@ -194,7 +195,6 @@ dns-secondary.cloudnx.cloud
 dns-tls.bitwiseshift.net
 dns-unfiltered.adguard.com
 dns.0ooo.icu
-dns.23-4.cn
 dns.233py.com
 dns.354688.xyz
 dns.3wv.de
@@ -423,7 +423,6 @@ dns.lvolland.fr
 dns.maitrekuc.fr
 dns.maolaohei.xyz
 dns.marasov.id
-dns.marbledfennec.net
 dns.mateo.ovh
 dns.mathewakhil.online
 dns.maybe.icu
@@ -525,7 +524,6 @@ dns.skrep.in
 dns.slinkyman.net
 dns.smartguard.io
 dns.soldier.terumi.club
-dns.spil.co.id
 dns.spirio.fr
 dns.sstomp.nl
 dns.startupstack.tech
@@ -1054,7 +1052,6 @@ security.cloudflare-dns.com
 security.rabbitdns.org
 sg-dns1.bancuh.com
 sg-sin.doh.sb
-sg-w-f-1.nashkan.net
 sg.yepdns.com
 sg01.dns4me.net
 sg1.dnswarden.com
