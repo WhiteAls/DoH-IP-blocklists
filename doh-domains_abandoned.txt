@@ -130,6 +130,7 @@ dns.criena.net
 dns.cybershell.xyz
 dns.d365.in
 dns.d96.info
+dns.daw.dev
 dns.dns-over-https.com
 dns.dnsoverhttps.net
 dns.dnssilo.top
@@ -172,7 +173,6 @@ dns.lightmaster.pw
 dns.lihj.me
 dns.linkr.ninja
 dns.mandre.dev
-dns.marbledfennec.net
 dns.melalandia.tk
 dns.milkpie.one
 dns.mipauns.com
@@ -182,7 +182,6 @@ dns.msxnet.ru
 dns.muxinghe.cn
 dns.ndo.dev
 dns.neowutran.ovh
-dns.netvpn.net
 dns.nhtsky.com
 dns.nixnet.xyz
 dns.norvig.dk

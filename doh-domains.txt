@@ -286,7 +286,6 @@ dns.daemon.za.net
 dns.dallinbryce.com
 dns.datenquark.de
 dns.david888.com
-dns.daw.dev
 dns.deadsec.net
 dns.decky.eu
 dns.decloudus.com
@@ -421,6 +420,7 @@ dns.lvolland.fr
 dns.maitrekuc.fr
 dns.maolaohei.xyz
 dns.marasov.id
+dns.marbledfennec.net
 dns.mateo.ovh
 dns.mathewakhil.online
 dns.maybe.icu
