@@ -89,6 +89,7 @@ cvt-ic-us-adns-001.clearviewtechnology.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
+deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -139,7 +140,6 @@ dns.dooks.uk
 dns.dutchwhite.nl
 dns.dyn1.de
 dns.east.comss.one
-dns.edgeburnmedia.com
 dns.edgy.network
 dns.editechstudio.com
 dns.ellichua.com
@@ -219,6 +219,7 @@ dns.theres.one
 dns.tierradeayala.com
 dns.truong.fi
 dns.vinokurov.tk
+dns.vip-kingstore.xyz
 dns.vishalk.com
 dns.vojtat.cz
 dns.wahr.top
