@@ -36,6 +36,7 @@ adguard.kss.ovh
 adguard.lista.my.id
 adguard.marto.si
 adguard.mattiafenzi.uk
+adguard.meddy94.de
 adguard.mrmartian.co
 adguard.nielsvoorn.nl
 adguard.oms-ctr.ru
@@ -88,7 +89,6 @@ cvt-ic-us-adns-001.clearviewtechnology.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
