@@ -800,7 +800,6 @@ fezgate.ovh
 fi-hel-w-f-2.nashkan.net
 firefox.dns.nextdns.io
 fly.io
-fnt01.dnscry.pt
 fr-dns1.bancuh.com
 fr1.dnswarden.com
 fra-dns.bitdefender.net
@@ -818,7 +817,6 @@ getdnsapi.net
 google-public-dns-a.google.com
 google-public-dns-b.google.com
 gustamadh.dynv6.net
-gva01.dnscry.pt
 gztech.me
 h.gjrick.tw
 han01.dnscry.pt
@@ -856,7 +854,6 @@ jabber-germany.de
 jackyes.ovh
 jcdns.fun
 jkdns.me
-jkt01.dnscry.pt
 jnb01.dnscry.pt
 jp-dns1.bancuh.com
 jp-kix.doh.sb
@@ -900,7 +897,6 @@ max.rethinkdns.com
 meganerd.nl
 megumin.is.my.waifu.cz
 mia01.dnscry.pt
-mil01.dnscry.pt
 morbitzer.de
 mozilla.cloudflare-dns.com
 muc01.dnscry.pt
@@ -1061,7 +1057,6 @@ sin02.dnscry.pt
 sin03.dnscry.pt
 sink.nolo.ltd
 sitdns.com
-sjc01.dnscry.pt
 sky.rethinkdns.com
 skydragoness.com
 slc01.dnscry.pt
@@ -1093,7 +1088,6 @@ tpe01.dnscry.pt
 trf01.dnscry.pt
 tributh.net
 truta.org
-tsm01.dnscry.pt
 ttag.dns.nomu.pw
 tuandns.duckdns.org
 tungdnsne.duckdns.org
