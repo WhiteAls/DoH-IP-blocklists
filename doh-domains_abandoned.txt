@@ -89,6 +89,7 @@ cvt-ic-us-adns-001.clearviewtechnology.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
+deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
