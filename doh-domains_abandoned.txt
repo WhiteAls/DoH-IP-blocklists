@@ -207,6 +207,7 @@ dns.seia.io
 dns.seiffert.me
 dns.sheggi.ch
 dns.shimul.me
+dns.simplylinux.ch
 dns.siry.de
 dns.sitdns.com
 dns.spil.co.id
@@ -345,6 +346,7 @@ geshido.vpn.geshido.ru
 groupy.ga
 gru01.dnscry.pt
 guard.sntrk.ru
+gustamadh.dynv6.net
 gva01.dnscry.pt
 hk.rslvr.eu
 hk2.ooroot.com
