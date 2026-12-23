@@ -304,7 +304,6 @@ dns.doh.best
 dns.dotnet.win
 dns.dyn1.de
 dns.eddi.net
-dns.edgeburnmedia.com
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.elemental.software
