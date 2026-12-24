@@ -298,6 +298,7 @@ dns.digitalsize.net
 dns.dns-53.com
 dns.dns-53.uk
 dns.dns-53.us
+dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
@@ -604,7 +605,6 @@ dns64.dns.google
 dns8.org
 dns9.quad9.net
 dnscache.e-utp.net
-dnsenc.com
 dnses.alekberg.net
 dnsforfamily.com
 dnsforge.de
@@ -882,6 +882,7 @@ lion.dns.qwer.pw
 lion.yazilimatolye.com
 llk01.dnscry.pt
 loadlow.me
+local.sufly.top
 lon01.dnscry.pt
 lukscasino-542-tr.xyz
 mad01.dnscry.pt
