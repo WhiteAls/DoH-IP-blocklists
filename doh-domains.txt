@@ -327,7 +327,6 @@ dns.flatuslifir.is
 dns.flightspace.net
 dns.flwagners.com
 dns.flymc.cc
-dns.foximao.cn
 dns.freopc.fr
 dns.freyja.pw
 dns.froth.zone

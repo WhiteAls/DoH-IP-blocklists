@@ -146,6 +146,7 @@ dns.ellichua.com
 dns.emeraldonion.org
 dns.emiliyan.com
 dns.feldy.my.id
+dns.foximao.cn
 dns.frank-ruan.com
 dns.glf.wtf
 dns.hafidzradhival.my.id
@@ -286,7 +287,6 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
-doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org
@@ -348,6 +348,7 @@ geshido.vpn.geshido.ru
 groupy.ga
 gru01.dnscry.pt
 guard.sntrk.ru
+gustamadh.dynv6.net
 gva01.dnscry.pt
 hk.rslvr.eu
 hk2.ooroot.com
