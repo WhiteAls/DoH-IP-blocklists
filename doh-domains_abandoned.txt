@@ -84,6 +84,7 @@ clientdns3.softcom.net
 cloud.198.games
 console.carestyle.org
 cossxiu.ga
+cph01.dnscry.pt
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
 de-fra-w-p-1.nashkan.net
@@ -146,7 +147,6 @@ dns.ellichua.com
 dns.emeraldonion.org
 dns.emiliyan.com
 dns.feldy.my.id
-dns.foximao.cn
 dns.frank-ruan.com
 dns.glf.wtf
 dns.hafidzradhival.my.id
@@ -210,6 +210,7 @@ dns.seia.io
 dns.seiffert.me
 dns.sheggi.ch
 dns.shimul.me
+dns.simplylinux.ch
 dns.siry.de
 dns.sitdns.com
 dns.spil.co.id
@@ -287,6 +288,7 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
+doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org

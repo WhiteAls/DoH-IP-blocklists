@@ -151,7 +151,6 @@ common.dot.dns.yandex.net
 commons.host
 comss.one
 comss.ru
-cph01.dnscry.pt
 crypto.sx
 cube.neubsi.at
 cvt01.dnscry.pt
@@ -327,6 +326,7 @@ dns.flatuslifir.is
 dns.flightspace.net
 dns.flwagners.com
 dns.flymc.cc
+dns.foximao.cn
 dns.freopc.fr
 dns.freyja.pw
 dns.froth.zone
