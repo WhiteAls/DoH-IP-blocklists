@@ -1,6 +1,5 @@
 1.xhr0no.my
 351242444.xyz
-3dcosas.xyz
 89433332.xyz
 a-bld.sys-adm.in
 a.family.ns.dnslify.com
@@ -151,6 +150,7 @@ dns.emiliyan.com
 dns.feldy.my.id
 dns.frank-ruan.com
 dns.glf.wtf
+dns.glorydns.com
 dns.hafidzradhival.my.id
 dns.hakutakucn.com
 dns.henek.ovh
