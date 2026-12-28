@@ -38,7 +38,6 @@ adguard-kartoffel.zernico.de
 adguard.aa4.co.uk
 adguard.abd.ong
 adguard.alu.dog
-adguard.beliefanx.cn
 adguard.bitteeinbyte.de
 adguard.blogssl.com
 adguard.bonis.de
@@ -337,6 +336,7 @@ dns.gayanalysing.co.uk
 dns.gi.co.id
 dns.ginovs.nl
 dns.girino.org
+dns.glorydns.com
 dns.gnb09.id
 dns.goldplate.org
 dns.google
