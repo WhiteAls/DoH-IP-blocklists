@@ -178,6 +178,7 @@ dns.lightmaster.pw
 dns.lihj.me
 dns.linkr.ninja
 dns.mandre.dev
+dns.marbledfennec.net
 dns.melalandia.tk
 dns.milkpie.one
 dns.mipauns.com
@@ -289,7 +290,6 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
-doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org
