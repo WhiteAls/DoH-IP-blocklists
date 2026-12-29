@@ -415,6 +415,7 @@ dns.lvolland.fr
 dns.maitrekuc.fr
 dns.maolaohei.xyz
 dns.marasov.id
+dns.marbledfennec.net
 dns.mateo.ovh
 dns.mathewakhil.online
 dns.maybe.icu
@@ -1143,6 +1144,5 @@ yyz01.dnscry.pt
 zakaria.website
 zal01.dnscry.pt
 zdn.ro
-zougloub.eu
 zrh1-ns01.monzoon.net
 zxcvb.pp.ua

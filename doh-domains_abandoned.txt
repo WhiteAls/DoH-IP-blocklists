@@ -178,7 +178,6 @@ dns.lightmaster.pw
 dns.lihj.me
 dns.linkr.ninja
 dns.mandre.dev
-dns.marbledfennec.net
 dns.melalandia.tk
 dns.milkpie.one
 dns.mipauns.com
@@ -513,3 +512,4 @@ ychen.cf
 ychen.ga
 ychen.gq
 zero.dns0.eu
+zougloub.eu
