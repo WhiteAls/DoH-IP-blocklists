@@ -150,6 +150,7 @@ dns.ellichua.com
 dns.emeraldonion.org
 dns.emiliyan.com
 dns.feldy.my.id
+dns.flightspace.net
 dns.frank-ruan.com
 dns.glf.wtf
 dns.hafidzradhival.my.id
